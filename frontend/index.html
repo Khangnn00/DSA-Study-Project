@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSA Match — Java Study Trainer</title>
+
+  <!-- ✅ Our CSS -->
+  <link rel="stylesheet" href="/assets/style.css" />
+
+  <style>
+    /* Slight extra polish directly here too */
+    body {
+      font-family: "Courier New", monospace;
+      background: #fafafa;
+      color: #111;
+      margin: 40px;
+      line-height: 1.6;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    button {
+      padding: 8px 14px;
+      cursor: pointer;
+      border: 1px solid #000;
+      background: white;
+      font-weight: bold;
+      transition: 0.15s;
+    }
+
+    button:hover {
+      background: #000;
+      color: #fff;
+    }
+
+    pre {
+      background: #111;
+      color: #fff;
+      padding: 18px;
+      border-radius: 6px;
+      font-size: 14px;
+      overflow-x: auto;
+    }
+
+    select {
+      padding: 6px;
+      border: 1px solid black;
+      font-size: 14px;
+      background: white;
+    }
+
+    .box {
+      padding: 12px;
+      border: 1px solid black;
+      margin-top: 10px;
+      background: #fff;
+    }
+
+    .small {
+      font-size: 13px;
+      color: #333;
+    }
+
+    .footer {
+      margin-top: 45px;
+      font-size: 12px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>DSA Match → Java</h1>
+
+  <button id="nextBtn">Next (🎲 Random)</button>
+
+  <div id="status" class="box">Loading…</div>
+
+  <div class="box">
+    <h3>Code Snippet</h3>
+    <pre id="codeDisplay">// waiting for snippet…</pre>
+  </div>
+
+  <div class="box">
+    <h3>Your Answer</h3>
+    <select id="choiceSelect">
+      <option>Loading choices…</option>
+    </select>
+    <br><br>
+    <button id="checkBtn">Check Answer</button>
+    <div id="result" class="small"></div>
+  </div>
+
+  <div class="box">
+    <h3>Progress</h3>
+    Correct: <span id="correctCount">0</span> <br>
+    Attempts: <span id="attemptCount">0</span> <br>
+    Accuracy: <span id="accuracy">0%</span>
+  </div>
+
+  <div class="box small">
+    <h3>Study Tips</h3>
+    • Linked lists → look for `.next` / `.prev` <br>
+    • Arrays → indexes, capacity checks <br>
+    • HashMap → buckets + chaining <br>
+    • BST → go left/right by key <br>
+    • Bubble vs Insertion vs Selection sorts →
+      swaps / min-index / shifting logic differences
+  </div>
+
+  <div class="footer" id="apiStatus">API: connecting…</div>
+
+  <!-- ✅ Our JS -->
+  <script src="/assets/app.js"></script>
+
+</body>
+</html>
